@@ -1,3 +1,9 @@
 @import "tailwindcss";
 
 
+
+@layer utility {
+	.padding-main {
+		@apply px-80 ;
+	}
+}
