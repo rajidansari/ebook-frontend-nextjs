@@ -1,6 +1,5 @@
 import HeroSection from "./components/Hero";
 import BookList from "./components/BookList";
-import Book from "./components/bookTypes";
 
 export default async function Home() {
 
